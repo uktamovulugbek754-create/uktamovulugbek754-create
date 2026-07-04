@@ -1,16 +1,20 @@
-## Hi there 👋
+## Salom, men Ulug'bek 👋
 
-<!--
-**uktamovulugbek754-create/uktamovulugbek754-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full-Stack Developer | Python & AI ilovalar (Groq, DeepL) | 🇺🇿 Uzbekistan
 
-Here are some ideas to get you started:
+Men AI-powered veb-ilovalar va avtomatlashtirish vositalarini yaratish bilan shug'ullanaman. Yangi texnologiyalarni o'rganish va amaliyotga tatbiq qilishni yaxshi ko'raman.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Ko'nikmalar
+- Python
+- HTML
+- AI API integratsiyasi (Groq, DeepL)
+- Web scraping va avtomatlashtirish
+
+### 🚀 Loyihalar
+- [tarjimon](https://github.com/uktamovulugbek754-create/tarjimon) — Groq, DeepL va nutqni tanish funksiyalariga ega AI tarjima ilovasi
+- [youtube-downloader](https://github.com/uktamovulugbek754-create/youtube-downloader) — YouTube video va MP3 yuklovchi sayt
+- [audiokitob](https://github.com/uktamovulugbek754-create/audiokitob) — Python asosidagi audiokitob loyihasi
+
+### 📫 Bog'lanish
+- Email: uktamovulugbek754@gmail.com
+- LinkedIn: [ulugbek-uktamov](https://www.linkedin.com/in/ulugbek-uktamov-27158831a/)
